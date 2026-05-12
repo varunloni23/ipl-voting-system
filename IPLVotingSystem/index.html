@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>IPL 2026 Winner Prediction</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+            padding-top: 50px;
+        }
+        h1 {
+            color: #2c3e50;
+        }
+        form {
+            background: white;
+            display: inline-block;
+            padding: 30px 40px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        label {
+            display: block;
+            text-align: left;
+            margin: 8px 0;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+        input[type="submit"] {
+            margin-top: 20px;
+            padding: 10px 30px;
+            font-size: 16px;
+            background-color: #2980b9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        input[type="submit"]:hover {
+            background-color: #3498db;
+        }
+    </style>
+</head>
+<body>
+    <h1>Who will win IPL 2026?</h1>
+    <form action="VoteServlet" method="post">
+        <label><input type="radio" name="team" value="CSK" required> CSK</label>
+        <label><input type="radio" name="team" value="MI"> MI</label>
+        <label><input type="radio" name="team" value="RCB"> RCB</label>
+        <label><input type="radio" name="team" value="KKR"> KKR</label>
+        <label><input type="radio" name="team" value="SRH"> SRH</label>
+        <label><input type="radio" name="team" value="RR"> RR</label>
+        <label><input type="radio" name="team" value="GT"> GT</label>
+        <label><input type="radio" name="team" value="DC"> DC</label>
+        <label><input type="radio" name="team" value="PBKS"> PBKS</label>
+        <label><input type="radio" name="team" value="LSG"> LSG</label>
+        <input type="submit" value="Vote">
+    </form>
+</body>
+</html>
